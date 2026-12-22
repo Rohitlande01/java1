@@ -5,7 +5,7 @@
 <body>
 
 <h1>Instagram </h1>
-<h3> first version - 1 </h3>
+<h3> second version - 2 </h3>
 <hr>
 
 <h2>HOME</h2>
